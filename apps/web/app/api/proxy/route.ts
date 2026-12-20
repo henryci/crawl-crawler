@@ -1,39 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
-
-/**
- * Allowed hosts for the proxy.
- * Only DCSS-related servers are permitted to prevent abuse.
- */
-const ALLOWED_HOSTS = [
-  'crawl.akrasiac.org',
-  'crawl.xtahua.com',
-  'underhound.eu',
-  'crawl.dcss.io',
-  'cbro.berotato.org',
-  'crawl.kelbi.org',
-  'crawl.project357.org',
-  'lazy-life.ddo.jp',
-  'crawl.develz.org',
-  'nemelex.cards',
-];
+import { isAllowedUrl } from '@/lib/morgue-hosts';
 
 const UNDERHOUND_HOST = 'underhound.eu';
 const UNDERHOUND_USERNAME_ENV = 'UNDERHOUND_BASIC_AUTH_USERNAME';
 const UNDERHOUND_PASSWORD_ENV = 'UNDERHOUND_BASIC_AUTH_PASSWORD';
-
-/**
- * Check if a URL's host is in our allowlist.
- */
-function isAllowedUrl(urlString: string): boolean {
-  try {
-    const url = new URL(urlString);
-    return ALLOWED_HOSTS.some(
-      (host) => url.hostname === host || url.hostname.endsWith(`.${host}`)
-    );
-  } catch {
-    return false;
-  }
-}
 
 function isUnderhoundHost(hostname: string): boolean {
   return hostname === UNDERHOUND_HOST || hostname.endsWith(`.${UNDERHOUND_HOST}`);

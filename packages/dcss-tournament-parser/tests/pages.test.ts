@@ -163,6 +163,14 @@ describe('entity pages', () => {
     expect(p.banners.find((b) => b.name === 'Slow & Steady')?.tier).toBe(2);
   });
 
+  it('player page: the "No games" placeholder row is not a win', () => {
+    const html = fixture('players/henryci.html').replace(
+      /(<caption class="sr-only">Recent wins[^<]*<\/caption>\s*<thead>[\s\S]*?<\/thead>)[\s\S]*?<\/table>/,
+      "$1\n<tr><td colspan='8'>No games</td></tr></table>",
+    );
+    expect(parsePlayerPage(html).wonGames).toEqual([]);
+  });
+
   it('player page: Streak Length is worth up to 20,000 points', () => {
     const p = parsePlayerPage(fixture('players/themeinteam.html'));
     expect(p.categories.find((c) => c.id === 'streak-length')?.points).toBe(20_000);

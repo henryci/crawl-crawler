@@ -33,7 +33,9 @@ function games(table: Table | undefined): GameRow[] {
   const server = columnIndex(table, 'Server');
   const player = columnIndex(table, 'Player');
   const text = (cells: Cell[], i: number): string => (i >= 0 ? (cells[i]?.text ?? '') : '');
-  return table.rows.map((cells) => ({
+  // An empty table holds one `<td colspan='8'>No games</td>` placeholder row.
+  const rows = table.rows.filter((cells) => cells.length >= table.columns.length);
+  return rows.map((cells) => ({
     score: parseNumber(text(cells, score)) ?? 0,
     char: text(cells, char),
     god: text(cells, god) ? normalizeGod(text(cells, god)) : undefined,

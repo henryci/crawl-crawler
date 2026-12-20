@@ -161,6 +161,9 @@ importers:
       dcss-player-parser:
         specifier: workspace:*
         version: link:../../packages/dcss-player-parser
+      dcss-tournament-parser:
+        specifier: workspace:*
+        version: link:../../packages/dcss-tournament-parser
       embla-carousel-react:
         specifier: 8.5.1
         version: 8.5.1(react@19.2.0)
@@ -323,10 +326,6 @@ importers:
         version: 1.6.1(@types/node@20.19.27)(lightningcss@1.30.2)
 
   packages/dcss-tournament-parser:
-    dependencies:
-      linkedom:
-        specifier: ^0.18.0
-        version: 0.18.12
     devDependencies:
       '@types/node':
         specifier: ^20.10.0

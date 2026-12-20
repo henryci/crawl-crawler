@@ -21,6 +21,7 @@ import {
   type DimensionKey,
   type MetricKey,
 } from "@/lib/analytics-types";
+import { isAllowedUrl } from "@/lib/morgue-hosts";
 
 // =============================================================================
 // Streak Analytics  (/analytics)
@@ -417,4 +418,34 @@ export function playerLink(usernameOrUrl: string): string {
     ? usernameOrUrl
     : `${CAO_PLAYER_BASE_URL}${usernameOrUrl.toLowerCase()}.html`;
   return `/player?url=${encodeURIComponent(url)}`;
+}
+
+// =============================================================================
+// Tournament  (/tournament)
+// =============================================================================
+
+export function tournamentLink(version = "0.35"): string {
+  return `/tournament/${version}`;
+}
+
+export function tournamentPlayerLink(slug: string, version = "0.35"): string {
+  return `/tournament/${version}/player/${encodeURIComponent(slug.toLowerCase())}`;
+}
+
+export function tournamentClanLink(slug: string, version = "0.35"): string {
+  return `/tournament/${version}/clan/${encodeURIComponent(slug)}`;
+}
+
+/** Head to head; `a` is always shown on the left. Either side may be omitted to open the picker. */
+export function tournamentCompareLink(a?: string, b?: string, version = "0.35"): string {
+  const p = new URLSearchParams();
+  if (a) p.set("a", a.toLowerCase());
+  if (b) p.set("b", b.toLowerCase());
+  const qs = p.toString();
+  return qs ? `/tournament/${version}/compare?${qs}` : `/tournament/${version}/compare`;
+}
+
+/** Morgues on a proxied host open in the /morgue viewer; others link to the raw file. */
+export function tournamentMorgueHref(url: string): { href: string; external: boolean } {
+  return isAllowedUrl(url) ? { href: morgueLink({ url }), external: false } : { href: url, external: true };
 }

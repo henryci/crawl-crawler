@@ -2,6 +2,7 @@
  * Derived facts about one player. Each function returns structured data
  * (ids, counts, lists); apps/web turns it into sentences.
  */
+import type { CategoryId } from '../categories.js';
 import type { PlayerCategory, PlayerRecord, Rarity, TournamentMeta } from '../types.js';
 
 export type Highlight =
@@ -16,9 +17,28 @@ export type Highlight =
   | { kind: 'banners'; count: number; topTier: number }
   | { kind: 'gems'; count: number }
   | { kind: 'gods-championed'; count: number; gods: string[] }
-  | { kind: 'top-recent-game'; score: number; char: string; place?: string; xl: number; morgue?: string };
+  | { kind: 'top-recent-game'; score: number; char: string; place?: string; xl: number; morgue?: string }
+  | { kind: 'category'; id: CategoryId; outcome: string; rank?: number }
+  | { kind: 'previous'; version: string; score: number }
+  | { kind: 'games'; games: number }
+  | { kind: 'points'; score: number };
+
+/** The category each highlight already speaks for, so a category fallback does not repeat it. */
+const HIGHLIGHT_CATEGORY: Partial<Record<Highlight['kind'], CategoryId>> = {
+  'best-score': 'best-high-score',
+  'fastest-win': 'fastest-real-time-win',
+  'fewest-turns': 'lowest-turncount-win',
+  'best-streak': 'streak-length',
+  'combo-records': 'combo-high-scores',
+  uniques: 'unique-harvesting',
+  branches: 'exploration',
+  banners: 'banner-collection',
+  gems: 'gem-collection',
+  'gods-championed': 'piety',
+};
 
 const MAX_HIGHLIGHTS = 6;
+const MIN_HIGHLIGHTS = 3;
 
 /**
  * Up to six highlights: the player's best moments first, then collection
@@ -73,6 +93,24 @@ export function highlights(player: PlayerRecord): Highlight[] {
     if (out.length >= MAX_HIGHLIGHTS) break;
     out.push(f);
   }
+  // Last resorts, so every player has something: other published category
+  // results (best rank first), the previous tournament, games played, then
+  // the points total.
+  if (out.length < MIN_HIGHLIGHTS) {
+    const covered = new Set(out.map((h) => HIGHLIGHT_CATEGORY[h.kind]));
+    const results = player.categories
+      .filter((c): c is PlayerCategory & { outcome: string } => c.outcome !== null && !covered.has(c.id) && c.id !== 'win-rate')
+      .sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity));
+    for (const c of results) {
+      if (out.length >= MIN_HIGHLIGHTS) break;
+      out.push({ kind: 'category', id: c.id, outcome: c.outcome, rank: c.rank });
+    }
+  }
+  if (out.length < MIN_HIGHLIGHTS && player.previous) {
+    out.push({ kind: 'previous', version: player.previous.version, score: player.previous.score });
+  }
+  if (out.length < MIN_HIGHLIGHTS && player.games) out.push({ kind: 'games', games: player.games });
+  if (out.length < MIN_HIGHLIGHTS && player.score > 0) out.push({ kind: 'points', score: player.score });
   return out.slice(0, MAX_HIGHLIGHTS);
 }
 
