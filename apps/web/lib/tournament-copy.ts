@@ -70,7 +70,10 @@ export const tournamentCopy = {
     stamp
       ? `Results from crawl.develz.org/tournament, last updated ${stamp}.`
       : "Results from crawl.develz.org/tournament.",
-  sectionPlayers: "Find a player",
+  sectionPlayers: "Players",
+  playerListMore: "Show more",
+  playerListLess: "Show fewer",
+  playerListShown: (shown: number) => `Showing the top ${formatNumber(shown)}`,
   sectionClans: "Clans",
   sectionCompare: "Compare two players",
   comparePick: "Compare",

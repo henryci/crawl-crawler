@@ -15,7 +15,7 @@ const MAX_RESULTS = 8;
 /** One fetch of the index per version, shared by every search box on the page. */
 const indexRequests = new Map<string, Promise<TournamentIndex>>();
 
-function loadIndex(version: string): Promise<TournamentIndex> {
+export function loadIndex(version: string): Promise<TournamentIndex> {
   let request = indexRequests.get(version);
   if (!request) {
     request = fetch(`/data/tournament/${version}/index.json`).then((res) => {

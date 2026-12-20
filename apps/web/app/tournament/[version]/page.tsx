@@ -7,9 +7,13 @@ import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/tournament/section";
 import { PlayerSearch } from "@/components/tournament/player-search";
 import { ComparePicker } from "@/components/tournament/compare-picker";
+import { PlayerList } from "@/components/tournament/player-list";
 import { getIndex, getMeta, TOURNAMENT_VERSIONS } from "@/lib/tournament/data";
 import { tournamentClanLink } from "@/lib/links";
 import { formatNumber, tournamentCopy } from "@/lib/tournament-copy";
+
+/** Players shown before "Show more"; the rest load from index.json on request. */
+const TOP_PLAYERS = 30;
 
 interface LandingProps {
   params: Promise<{ version: string }>;
@@ -32,13 +36,16 @@ export default async function TournamentLandingPage({ params }: LandingProps) {
   const [meta, index] = await Promise.all([getMeta(version), getIndex(version)]);
   if (!meta || !index) notFound();
   const clans = [...index.clans].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
+  const topPlayers = [...index.players].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name)).slice(0, TOP_PLAYERS);
+  const clanNames = Object.fromEntries(index.clans.map((c) => [c.slug, c.name]));
 
   return (
     <PageWrapper>
       <PageHeader title={tournamentCopy.landingTitle(version)} subtitle={tournamentCopy.landingSubtitle} icon={Trophy} variant="gold" />
       <div className="space-y-6">
         <Section title={tournamentCopy.sectionPlayers} note={tournamentCopy.scoredLine(meta.playersScored)}>
-          <PlayerSearch version={version} source="tournament_landing" className="max-w-md" />
+          <PlayerSearch version={version} source="tournament_landing" className="mb-5 max-w-md" />
+          <PlayerList version={version} top={topPlayers} total={index.players.length} clanNames={clanNames} />
         </Section>
 
         <Section title={tournamentCopy.sectionCompare}>
