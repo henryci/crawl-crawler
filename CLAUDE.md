@@ -27,11 +27,13 @@ packages/dcss-morgue-parser/      Raw morgue text -> MorgueData
 packages/dcss-player-parser/      Player page HTML -> PlayerData
 packages/dcss-game-data/          Canonical static game data (species/gods/branches/etc)
 packages/dcss-combo-records-parser/
+packages/dcss-tournament-parser/  Tournament site HTML -> records, highlights, comparisons
 packages/game-data-db/            PostgreSQL access + migrations
 packages/sample_morgues/          Test/reference morgue files
 scripts/morgue-loader/            Parse morgues and insert into DB
 scripts/streak-downloader/        Download morgues for streak analysis (Python)
 scripts/combo-records-updater/
+scripts/tournament-snapshot/      Download a tournament and write apps/web/public/data/tournament/
 scripts/morgue-parser-diagnostic/ Troubleshoot parser failures
 ```
 
@@ -71,6 +73,8 @@ pnpm db:reset
 # Data jobs
 pnpm load:morgues
 pnpm download:combo-records
+pnpm download:tournament -- --version 0.35            # gentle, resumable; ~2,400 pages
+pnpm download:tournament -- --version 0.35 --offline  # rebuild JSON from the cache only
 
 # Parser diagnostics
 pnpm diagnose:morgue

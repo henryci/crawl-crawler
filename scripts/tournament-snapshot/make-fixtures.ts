@@ -33,7 +33,10 @@ function trimTables(html: string, wanted: RegExp): string {
 }
 
 async function main(): Promise<void> {
-  const { values } = parseArgs({ options: { version: { type: 'string', default: '0.35' } } });
+  const { values } = parseArgs({
+    args: process.argv.slice(2).filter((a) => a !== '--'),
+    options: { version: { type: 'string', default: '0.35' } },
+  });
   const version = values.version ?? '0.35';
   const cache = path.join(here, '.cache', version);
   const out = path.join(repoRoot, 'packages/dcss-tournament-parser/tests/fixtures', version);

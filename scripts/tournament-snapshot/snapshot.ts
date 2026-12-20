@@ -21,6 +21,8 @@ const repoRoot = path.resolve(here, '../..');
 
 function parseCli(): { version: string; previous: string | null; opts: DownloadOptions; downloadOnly: boolean } {
   const { values } = parseArgs({
+    // pnpm forwards a literal `--` before script flags.
+    args: process.argv.slice(2).filter((a) => a !== '--'),
     options: {
       version: { type: 'string', default: '0.35' },
       previous: { type: 'string' },
