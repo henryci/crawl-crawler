@@ -1,0 +1,154 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+      
+  
+  Fastest Real Time Win Ranking
+
+    </title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.3.1/css/fixedColumns.bootstrap4.min.css"/>
+    <link rel="stylesheet" href="https://crawl.develz.org/tournament/0.35/style.css">
+  </head>
+
+  <body class="text-light">
+    <a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+    <nav class="navbar navbar-dark navbar-expand-lg">
+      <a class="navbar-brand overflow-hidden" href="https://crawl.develz.org/tournament/0.35">
+        <img src="https://crawl.develz.org/tournament/0.35/images/stone_soup_icon-32x32.png" class="pixel-art mr-1 align-top" width="32" height="32" alt="">
+        Dungeon Crawl Stone Soup 0.35 Tournament
+      </a>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/overview.html>Home</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35>Rules</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/all-players-ranks.html>Players</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/teams.html>Clans</a>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" data-toggle="dropdown" href="#" role="button">Player Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/win-rate.html">Win Rate</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/lowest-turncount-win.html">Lowest Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " data-toggle="dropdown" href="#" role="button">Clan Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-low-turncount-win.html">Low Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/current-games.html>Ongoing Games</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/combo-scoreboard.html>Combo Scoreboard</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/search.html>Search</a>
+              </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container my-3" id="content">
+      
+  
+  <div class="row">
+    <div class="col">
+      <h2>Fastest Real Time Win Ranking</h2>
+      <img
+        src="https://crawl.develz.org/tournament/0.35/images/individual/fastest-real-time-win.png"
+        alt=""
+        class="rounded img-thumbnail"
+        style="background: black; max-width: 250px;"
+      >
+      <p>
+        Makhleb wants to see bloodshed as quickly as possible and ranks players according to their fastest win.
+      </p>
+      <div class="table-responsive">
+<table class="table-striped table-dark table dcss-datatable table-hover table-bordered">
+<thead>
+<tr><th>#</th><th>Player</th><th>Duration</th><th>Species</th><th>Background</th><th>Morgue</th></tr>
+</thead>
+<tr class=""><td class="px-2 text-right text-monospace py-1">35</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/removed.html">removed</a></td><td class="px-2 text-right text-monospace py-1">01:31:38</td><td class="px-2 py-1">Gale Centaur</td><td class="px-2 py-1">Delver</td><td class="px-2 py-1"><a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261217-232705.txt">Morgue</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">38</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/rrcipolla.html">rrcipolla</a></td><td class="px-2 text-right text-monospace py-1">01:32:36</td><td class="px-2 py-1">Minotaur</td><td class="px-2 py-1">Berserker</td><td class="px-2 py-1"><a href="https://crawl.akrasiac.org/rawdata/rrcipolla/morgue-rrcipolla-20261215-052105.txt">Morgue</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">48</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/henryci.html">henryci</a></td><td class="px-2 text-right text-monospace py-1">01:43:28</td><td class="px-2 py-1">Minotaur</td><td class="px-2 py-1">Berserker</td><td class="px-2 py-1"><a href="https://crawl.akrasiac.org/rawdata/henryci/morgue-henryci-20261216-061503.txt">Morgue</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">104</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/sekai.html">sekai</a></td><td class="px-2 text-right text-monospace py-1">02:20:51</td><td class="px-2 py-1">Mountain Dwarf</td><td class="px-2 py-1">Shapeshifter</td><td class="px-2 py-1"><a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261206-075212.txt">Morgue</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">154</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="px-2 text-right text-monospace py-1">02:54:42</td><td class="px-2 py-1">Mountain Dwarf</td><td class="px-2 py-1">Brigand</td><td class="px-2 py-1"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261218-014307.txt">Morgue</a></td></tr>
+</table>
+</div>
+
+    </div>
+  </div>
+
+
+      <div class="row">
+              <small>Last updated 2026-12-20 20:21:19 UTC.</small>
+            </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.26.0/moment.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/dataTables.bootstrap4.min.js"></script>
+    <script src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
+    <script src="https://crawl.develz.org/tournament/0.35/script.js"></script>
+  </body>
+</html>

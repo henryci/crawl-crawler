@@ -12,6 +12,7 @@
     "test:parser": "pnpm --filter dcss-morgue-parser test",
     "build:combo-parser": "pnpm --filter dcss-combo-records-parser build",
     "download:combo-records": "pnpm --filter dcss-combo-records-parser build && node packages/dcss-combo-records-parser/dist/cli.js --output apps/web/public/data/combo-records.json",
+    "download:tournament": "pnpm --filter dcss-tournament-parser build && tsx scripts/tournament-snapshot/snapshot.ts",
     "diagnose:morgue": "pnpm --filter dcss-morgue-parser build && pnpm --filter morgue-parser-diagnostic diagnose",
     "diagnose:morgue:verbose": "pnpm --filter dcss-morgue-parser build && pnpm --filter morgue-parser-diagnostic diagnose:verbose",
     "db:migrate": "tsx --env-file=apps/web/.env packages/game-data-db/src/migrate.ts",
