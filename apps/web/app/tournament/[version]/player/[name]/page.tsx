@@ -72,7 +72,7 @@ export default async function TournamentPlayerPage({ params }: PlayerPageProps) 
   const clanmates = others.filter((_, i) => otherRecords[i] !== null);
 
   const pct = topPercent(player, meta);
-  const moments = highlights(player);
+  const moments = highlights(player, rarity);
   const strongest = strongestCategories(player);
   const feats = rareFeats(player, rarity);
   const nextSteps = withinReach(player, meta, rarity);
@@ -117,7 +117,7 @@ export default async function TournamentPlayerPage({ params }: PlayerPageProps) 
         <Section title={sectionTitles.highlights}>
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {moments.map((h, i) => {
-              const text = highlightText(h);
+              const text = highlightText(h, (f) => featLine(f, meta));
               const morgue = "morgue" in h ? h.morgue : undefined;
               return (
                 <li key={`${h.kind}-${i}`} className="rounded-lg border border-border bg-secondary/20 px-4 py-3">

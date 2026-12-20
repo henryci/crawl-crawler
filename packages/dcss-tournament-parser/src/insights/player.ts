@@ -19,6 +19,7 @@ export type Highlight =
   | { kind: 'gods-championed'; count: number; gods: string[] }
   | { kind: 'top-recent-game'; score: number; char: string; place?: string; xl: number; morgue?: string }
   | { kind: 'category'; id: CategoryId; outcome: string; rank?: number }
+  | { kind: 'rare-feat'; feat: RareFeat }
   | { kind: 'previous'; version: string; score: number }
   | { kind: 'games'; games: number }
   | { kind: 'points'; score: number };
@@ -44,7 +45,7 @@ const MIN_HIGHLIGHTS = 3;
  * Up to six highlights: the player's best moments first, then collection
  * results so that a player without wins still has something to celebrate.
  */
-export function highlights(player: PlayerRecord): Highlight[] {
+export function highlights(player: PlayerRecord, rarity?: Rarity): Highlight[] {
   const out: Highlight[] = [];
   const firstWin = [...player.wonGames].sort((a, b) => a.date.localeCompare(b.date))[0];
   if (firstWin) {
@@ -94,7 +95,8 @@ export function highlights(player: PlayerRecord): Highlight[] {
     out.push(f);
   }
   // Last resorts, so every player has something: other published category
-  // results (best rank first), the previous tournament, games played, then
+  // results (best rank first), the rarest things they hold, the previous
+  // tournament, games played, then
   // the points total.
   if (out.length < MIN_HIGHLIGHTS) {
     const covered = new Set(out.map((h) => HIGHLIGHT_CATEGORY[h.kind]));
@@ -105,6 +107,9 @@ export function highlights(player: PlayerRecord): Highlight[] {
       if (out.length >= MIN_HIGHLIGHTS) break;
       out.push({ kind: 'category', id: c.id, outcome: c.outcome, rank: c.rank });
     }
+  }
+  if (out.length < MIN_HIGHLIGHTS && rarity) {
+    for (const feat of rareFeats(player, rarity, MIN_HIGHLIGHTS - out.length)) out.push({ kind: 'rare-feat', feat });
   }
   if (out.length < MIN_HIGHLIGHTS && player.previous) {
     out.push({ kind: 'previous', version: player.previous.version, score: player.previous.score });

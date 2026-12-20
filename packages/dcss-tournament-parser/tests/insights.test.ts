@@ -78,7 +78,7 @@ describe('player insights', () => {
   });
 
   it('highlights: a player without a page still has fallbacks', () => {
-    const h = highlights(player('singyu'));
+    const h = highlights(player('singyu'), assembled().rarity);
     expect(h.length).toBeGreaterThanOrEqual(3);
     expect(h.every((x) => x.kind !== 'first-win')).toBe(true);
   });

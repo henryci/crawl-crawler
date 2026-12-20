@@ -13,6 +13,7 @@ import type {
   CollectionKey,
   FeatKind,
   Highlight,
+  RareFeat,
   WithinReach,
 } from "dcss-tournament-parser";
 
@@ -202,7 +203,8 @@ export interface HighlightText {
 const charText = (char: string, species?: string, background?: string): string =>
   char || [species, background].filter(Boolean).join(" ");
 
-export function highlightText(h: Highlight): HighlightText {
+/** `describeFeat` words a rare feat; it needs the page's meta for banner and gem names. */
+export function highlightText(h: Highlight, describeFeat: (feat: RareFeat) => string): HighlightText {
   switch (h.kind) {
     case "first-win":
       return {
@@ -251,6 +253,8 @@ export function highlightText(h: Highlight): HighlightText {
         title: categoryLabels[h.id],
         body: `${outcomeText(h.id, h.outcome)}${h.rank ? `, #${formatNumber(h.rank)} in the category` : ""}`,
       };
+    case "rare-feat":
+      return { title: "Rare feat", body: describeFeat(h.feat) };
     case "previous":
       return { title: `Back from ${h.version}`, body: `Also played the ${h.version} tournament, scoring ${plural(h.score, "point")}` };
     case "games":

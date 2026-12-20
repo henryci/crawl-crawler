@@ -135,7 +135,7 @@ function printReport(out: AssembledSnapshot): number {
   console.log(`  Scored but absent from win-rate.html: ${report.absentFromWinRate.length}`);
   console.log(`  Won Games count differs from win-rate.html: ${report.winCountMismatch.length}`);
   for (const m of report.winCountMismatch.slice(0, 10)) console.log(`    ${m.slug}: ${m.wonGames} won games vs ${m.winRate}`);
-  const few = out.players.filter((p) => highlights(p).length < 3);
+  const few = out.players.filter((p) => highlights(p, out.rarity).length < 3);
   console.log(`  Players with fewer than three highlights: ${few.length}${few.length ? ` (${few.slice(0, 10).map((p) => p.slug).join(', ')})` : ''}`);
   const failures = checkExpected(out);
   if (failures.length === 0) console.log('  Section 10 fixture values: all match');
