@@ -1,0 +1,165 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+      
+  
+  Nemelex' Choice Ranking
+
+    </title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.3.1/css/fixedColumns.bootstrap4.min.css"/>
+    <link rel="stylesheet" href="https://crawl.develz.org/tournament/0.35/style.css">
+  </head>
+
+  <body class="text-light">
+    <a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+    <nav class="navbar navbar-dark navbar-expand-lg">
+      <a class="navbar-brand overflow-hidden" href="https://crawl.develz.org/tournament/0.35">
+        <img src="https://crawl.develz.org/tournament/0.35/images/stone_soup_icon-32x32.png" class="pixel-art mr-1 align-top" width="32" height="32" alt="">
+        Dungeon Crawl Stone Soup 0.35 Tournament
+      </a>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/overview.html>Home</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35>Rules</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/all-players-ranks.html>Players</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/teams.html>Clans</a>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" data-toggle="dropdown" href="#" role="button">Player Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/win-rate.html">Win Rate</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/lowest-turncount-win.html">Lowest Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " data-toggle="dropdown" href="#" role="button">Clan Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-low-turncount-win.html">Low Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/current-games.html>Ongoing Games</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/combo-scoreboard.html>Combo Scoreboard</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/search.html>Search</a>
+              </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container my-3" id="content">
+      
+  
+  <div class="row">
+    <div class="col">
+      <h2>Nemelex' Choice Ranking</h2>
+      <img
+        src="https://crawl.develz.org/tournament/0.35/images/individual/nemelex-choice.png"
+        alt=""
+        class="rounded img-thumbnail"
+        style="background: black; max-width: 250px;"
+      >
+      <p>
+        Nemelex Xobeh wants to see players struggle against randomness and ranks players who persevere with combos randomly chosen and announced throughout the tournament. The first nine players to win a given Nemelex' choice combo earn a point in this category and Nemelex ranks players by their score in this category. The possible combos are those with no more than 26 online wins for the last 9 versions of DCSS (0.27 and later) that were also not chosen in the last tournament.
+      </p>
+        
+
+
+<p class="lead">
+  Current combo:
+  <span class="font-weight-bold">HuFw</span>.
+  Chosen on 2026-12-20 17:19:10 UTC.
+</p>
+<p>
+  Previous combos:
+  <span class="font-weight-bold">NaNe</span> (won: <s>9 individual</s>, 4 clan), <span class="font-weight-bold">CoEn</span> (won: <s>9 individual</s>, 5 clan), <span class="font-weight-bold">GCCA</span> (won: 7 individual, 5 clan), <span class="font-weight-bold">MiFE</span> (won: <s>9 individual</s>, <s>9 clan</s>), <span class="font-weight-bold">PoCj</span> (won: <s>9 individual</s>, 5 clan), <span class="font-weight-bold">MDSh</span> (won: <s>9 individual</s>, 4 clan), <span class="font-weight-bold">ReMy</span> (won: <s>9 individual</s>, 6 clan), <span class="font-weight-bold">DERe</span> (won: <s>9 individual</s>, 6 clan), <span class="font-weight-bold">SpHW</span> (won: <s>9 individual</s>, 3 clan), <span class="font-weight-bold">TrSu</span> (won: <s>9 individual</s>, 7 clan), <span class="font-weight-bold">VSHs</span> (won: <s>9 individual</s>, 7 clan), <span class="font-weight-bold">FoSt</span> (won: <s>9 individual</s>, 7 clan), <span class="font-weight-bold">GrAE</span> (won: <s>9 individual</s>, 7 clan), <span class="font-weight-bold">HuCK</span> (won: <s>9 individual</s>, 4 clan), <span class="font-weight-bold">OnHs</span> (won: <s>9 individual</s>, 8 clan), <span class="font-weight-bold">TeAr</span> (won: <s>9 individual</s>, 6 clan), <span class="font-weight-bold">KoFw</span> (won: <s>9 individual</s>, 4 clan), <span class="font-weight-bold">PoBe</span> (won: 8 individual, 5 clan), <span class="font-weight-bold">MuFw</span> (won: 5 individual, 2 clan), <span class="font-weight-bold">GCHW</span> (won: 6 individual, 2 clan), <span class="font-weight-bold">MfMy</span> (won: <s>9 individual</s>, 6 clan), <span class="font-weight-bold">GCWr</span> (won: 7 individual, 6 clan), <span class="font-weight-bold">OnEn</span> (won: 7 individual, 4 clan), <span class="font-weight-bold">TrIE</span> (won: <s>9 individual</s>, 7 clan), <span class="font-weight-bold">DjSt</span> (won: 7 individual, 3 clan), <span class="font-weight-bold">TeIE</span> (won: 6 individual, 2 clan), <span class="font-weight-bold">ReWr</span> (won: <s>9 individual</s>, 5 clan), <span class="font-weight-bold">MuHs</span> (won: 3 individual, 1 clan), <span class="font-weight-bold">OpNe</span> (won: 5 individual, 3 clan), <span class="font-weight-bold">CoFE</span> (won: 2 individual, 1 clan), <span class="font-weight-bold">ReBr</span> (won: 8 individual, 6 clan), <span class="font-weight-bold">FoSu</span> (won: 4 individual, 2 clan), <span class="font-weight-bold">KoSh</span> (won: 7 individual, 5 clan), <span class="font-weight-bold">SpGl</span> (won: 5 individual, 3 clan), <span class="font-weight-bold">VSCj</span> (won: 5 individual, 4 clan), <span class="font-weight-bold">GnSt</span> (won: 3 individual, 3 clan), <span class="font-weight-bold">VSEE</span> (won: 6 individual, 5 clan), <span class="font-weight-bold">MDBr</span> (won: <s>9 individual</s>, 6 clan), <span class="font-weight-bold">GCDe</span> (won: 4 individual, 2 clan), <span class="font-weight-bold">PoAE</span> (won: 8 individual, 4 clan), <span class="font-weight-bold">BaMy</span> (won: 3 individual, 2 clan), <span class="font-weight-bold">DgNe</span> (won: 4 individual, 2 clan), <span class="font-weight-bold">GrEn</span> (won: 4 individual, 3 clan), <span class="font-weight-bold">DsSt</span> (won: 5 individual, 2 clan), <span class="font-weight-bold">PoMo</span> (won: 2 individual, 1 clan), <span class="font-weight-bold">FoHW</span> (won: 1 individual, 0 clan), <span class="font-weight-bold">ReHu</span> (won: 4 individual, 2 clan), <span class="font-weight-bold">CoCj</span> (won: 2 individual, 1 clan), and <span class="font-weight-bold">TeCA</span> (won: 1 individual, 0 clan)
+</p>
+
+      <div class="table-responsive">
+<table class="table-striped table-dark table dcss-datatable table-hover table-bordered">
+<thead>
+<tr><th>#</th><th>Player</th><th>Score</th><th>Games</th></tr>
+</thead>
+<tr class=""><td class="px-2 text-right text-monospace py-1">1</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/removed.html">removed</a></td><td class="px-2 text-right text-monospace py-1">23</td><td class="px-2 py-1"><a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261216-115644.txt">KoSh</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261219-103814.txt">GrEn</a>, <a href="https://crawl.roguelikes.gg/morgue/removed/morgue-removed-20261206-200457.txt">SpHW</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261217-232705.txt">GCDe</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261216-170201.txt">SpGl</a>, <a href="https://crawl.roguelikes.gg/morgue/removed/morgue-removed-20261206-050953.txt">PoCj</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261219-173441.txt">PoMo</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261215-232451.txt">ReBr</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261220-003540.txt">ReHu</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261216-093709.txt">FoSu</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261218-171822.txt">BaMy</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261220-111947.txt">CoCj</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261215-111253.txt">MuHs</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261215-202930.txt">CoFE</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261216-195534.txt">VSCj</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261218-220035.txt">DgNe</a>, <a href="https://crawl.roguelikes.gg/morgue/removed/morgue-removed-20261206-072544.txt">MDSh</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261219-130817.txt">DsSt</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261217-191207.txt">MDBr</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261219-213429.txt">FoHW</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261214-212101.txt">TeIE</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261220-171125.txt">TeCA</a>, <a href="https://crawl.xtahua.com/crawl/morgue/removed/morgue-removed-20261218-112358.txt">PoAE</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">2</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="px-2 text-right text-monospace py-1">15</td><td class="px-2 py-1"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261209-200926.txt">TeAr</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261208-225159.txt">FoSt</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261210-232347.txt">OnHs</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261218-014307.txt">MDBr</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261206-011426.txt">CoEn</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261208-010449.txt">TrSu</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261217-223554.txt">VSEE</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261204-235927.txt">NaNe</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261213-033057.txt">MfMy</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261210-052911.txt">KoFw</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261212-015018.txt">GCCA</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261206-071123.txt">PoCj</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261216-024619.txt">OpNe</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261215-054430.txt">ReWr</a>, <a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261207-031138.txt">SpHW</a></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">3</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/sekai.html">sekai</a></td><td class="px-2 text-right text-monospace py-1">14</td><td class="px-2 py-1"><a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261206-050326.txt">MiFE</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261207-120721.txt">SpHW</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261208-102331.txt">GrAE</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261220-105742.txt">BaMy</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261206-121448.txt">ReMy</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261207-163724.txt">VSHs</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261209-094831.txt">TeAr</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261219-082538.txt">DgNe</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261219-150817.txt">DsSt</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261210-101046.txt">GCCA</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261218-163301.txt">MDBr</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261216-102419.txt">OpNe</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261218-125915.txt">PoAE</a>, <a href="https://archive.nemelex.cards/morgue/sekai/morgue-sekai-20261206-075212.txt">MDSh</a></td></tr>
+</table>
+</div>
+
+    </div>
+  </div>
+
+
+      <div class="row">
+              <small>Last updated 2026-12-20 20:21:19 UTC.</small>
+            </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.26.0/moment.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/dataTables.bootstrap4.min.js"></script>
+    <script src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
+    <script src="https://crawl.develz.org/tournament/0.35/script.js"></script>
+  </body>
+</html>

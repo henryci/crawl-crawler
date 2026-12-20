@@ -3,4 +3,5 @@ packages:
   - "packages/*"
   - "scripts/morgue-loader"
   - "scripts/morgue-parser-diagnostic"
+  - "scripts/tournament-snapshot"
 

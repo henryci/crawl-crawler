@@ -29,7 +29,12 @@ export type TrackingEventName =
   | "optimizer_result"
   | "records_filters_applied"
   | "records_sorted"
-  | "share_link_copied";
+  | "share_link_copied"
+  | "tournament_player_loaded"
+  | "tournament_compare_loaded"
+  | "tournament_clan_loaded"
+  | "tournament_search"
+  | "tournament_player_list_more";
 
 export type TrackingParams = Record<string, string | number | boolean | undefined>;
 

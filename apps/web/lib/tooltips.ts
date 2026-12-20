@@ -12,6 +12,7 @@ export const navTooltips = {
   morgueViewer: "A morgue file viewer, bare-bones today but has potential",
   playerSummary: "A view of a player's games with basic sorting and filtering",
   records: "Sortable, filterable list of combo records. Find your next goal",
+  tournament: "The 0.35 tournament: every scoring player's page, head to head with a friend, and what each clan member brought",
   blog: "Findings from the data, each one linked to the live view that shows it, plus what changed on the site",
   about: "Site status, words from me, limited value",
   appeal: "Three proposals for the DCSS dev community",

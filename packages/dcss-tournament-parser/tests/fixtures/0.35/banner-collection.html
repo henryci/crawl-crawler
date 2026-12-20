@@ -1,0 +1,372 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+      
+  
+  Banner Collection Ranking
+
+    </title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.3.1/css/fixedColumns.bootstrap4.min.css"/>
+    <link rel="stylesheet" href="https://crawl.develz.org/tournament/0.35/style.css">
+  </head>
+
+  <body class="text-light">
+    <a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+    <nav class="navbar navbar-dark navbar-expand-lg">
+      <a class="navbar-brand overflow-hidden" href="https://crawl.develz.org/tournament/0.35">
+        <img src="https://crawl.develz.org/tournament/0.35/images/stone_soup_icon-32x32.png" class="pixel-art mr-1 align-top" width="32" height="32" alt="">
+        Dungeon Crawl Stone Soup 0.35 Tournament
+      </a>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/overview.html>Home</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35>Rules</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/all-players-ranks.html>Players</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/teams.html>Clans</a>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" data-toggle="dropdown" href="#" role="button">Player Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/win-rate.html">Win Rate</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/lowest-turncount-win.html">Lowest Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " data-toggle="dropdown" href="#" role="button">Clan Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-low-turncount-win.html">Low Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/current-games.html>Ongoing Games</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/combo-scoreboard.html>Combo Scoreboard</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/search.html>Search</a>
+              </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container my-3" id="content">
+      
+  
+  <div class="row">
+    <div class="col">
+      <h2>Banner Collection Ranking</h2>
+      <img
+        src="https://crawl.develz.org/tournament/0.35/images/individual/banner-collection.png"
+        alt=""
+        class="rounded img-thumbnail"
+        style="background: black; max-width: 250px;"
+      >
+      <p>
+        Some DCSS gods are too busy with divine affairs to rank an entire category, but most gods rewards players for certain achievements with tiered banners. Players are awarded points for each banner, with tier one banners worth 1 point, tier 2 worth 2 points, and tier 3 worth 4 points.
+      </p>
+      <div class="table-responsive">
+<table class="table-striped table-dark table dcss-datatable table-hover table-bordered">
+<thead>
+<tr><th>#</th><th>Player</th><th>Banner Completion / 100</th><th>Banners Completed</th></tr>
+</thead>
+<tr class=""><td class="px-2 text-right text-monospace py-1">11</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/sekai.html">sekai</a></td><td class="px-2 text-right text-monospace py-1">64</td><td class="px-2 py-1"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png" alt="Ashenzari 3" title="Ashenzari 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ffbb99" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png" alt="Cheibriados 3" title="Cheibriados 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#66ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png" alt="Dithmenos 3" title="Dithmenos 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#330033" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png" alt="Fedhas 2" title="Fedhas 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#0b2b26" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png" alt="Gozag 2" title="Gozag 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#cc9900" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/hepliaklqana.png" alt="Hepliaklqana 3" title="Hepliaklqana 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#00b359" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png" alt="Ignis 3" title="Ignis 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#f5ec89" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png" alt="Jiyva 3" title="Jiyva 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#99ff66" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/makhleb.png" alt="Makhleb 3" title="Makhleb 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff3300" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/nemelex-xobeh.png" alt="Nemelex Xobeh 3" title="Nemelex Xobeh 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff66ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png" alt="Okawaru 3" title="Okawaru 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#99b3e6" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png" alt="Qazlal 3" title="Qazlal 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#0088cc" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png" alt="Sif Muna 2" title="Sif Muna 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#000099" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png" alt="The Shining One 1" title="The Shining One 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffd633" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png" alt="Uskayaw 2" title="Uskayaw 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#4d0026" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png" alt="Vehumet 2" title="Vehumet 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffb3ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png" alt="Wu Jian Council 1" title="Wu Jian Council 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff3333" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png" alt="Xom 3" title="Xom 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff00ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png" alt="Yredelemnul 3" title="Yredelemnul 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#994d00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/zin.png" alt="Zin 3" title="Zin 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#e6e6e6" loading="lazy"></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">19</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="px-2 text-right text-monospace py-1">55</td><td class="px-2 py-1"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png" alt="Ashenzari 3" title="Ashenzari 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ffbb99" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png" alt="Cheibriados 3" title="Cheibriados 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#66ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png" alt="Dithmenos 2" title="Dithmenos 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#330033" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/elyvilon.png" alt="Elyvilon 2" title="Elyvilon 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ff69b4" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png" alt="Fedhas 2" title="Fedhas 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#0b2b26" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png" alt="Gozag 2" title="Gozag 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#cc9900" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/hepliaklqana.png" alt="Hepliaklqana 3" title="Hepliaklqana 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#00b359" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png" alt="Ignis 3" title="Ignis 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#f5ec89" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png" alt="Jiyva 3" title="Jiyva 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#99ff66" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/lugonu.png" alt="Lugonu 1" title="Lugonu 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#990073" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/nemelex-xobeh.png" alt="Nemelex Xobeh 3" title="Nemelex Xobeh 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff66ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png" alt="Okawaru 2" title="Okawaru 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#99b3e6" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png" alt="Qazlal 1" title="Qazlal 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#0088cc" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png" alt="Sif Muna 1" title="Sif Muna 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000099" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png" alt="The Shining One 1" title="The Shining One 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffd633" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png" alt="Uskayaw 2" title="Uskayaw 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#4d0026" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png" alt="Vehumet 2" title="Vehumet 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffb3ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png" alt="Wu Jian Council 1" title="Wu Jian Council 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff3333" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png" alt="Xom 3" title="Xom 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#00ff00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png" alt="Yredelemnul 3" title="Yredelemnul 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#994d00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/zin.png" alt="Zin 3" title="Zin 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#e6e6e6" loading="lazy"></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">28</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/henryci.html">henryci</a></td><td class="px-2 text-right text-monospace py-1">46</td><td class="px-2 py-1"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png" alt="Ashenzari 3" title="Ashenzari 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ffbb99" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png" alt="Cheibriados 2" title="Cheibriados 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#66ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png" alt="Dithmenos 2" title="Dithmenos 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#330033" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/elyvilon.png" alt="Elyvilon 1" title="Elyvilon 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff69b4" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png" alt="Fedhas 2" title="Fedhas 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#0b2b26" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png" alt="Gozag 2" title="Gozag 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#cc9900" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png" alt="Ignis 2" title="Ignis 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#f5ec89" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png" alt="Jiyva 1" title="Jiyva 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#99ff66" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/kikubaaqudgha.png" alt="Kikubaaqudgha 1" title="Kikubaaqudgha 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000000" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/lugonu.png" alt="Lugonu 1" title="Lugonu 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#990073" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/makhleb.png" alt="Makhleb 3" title="Makhleb 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff3300" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png" alt="Okawaru 2" title="Okawaru 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#99b3e6" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png" alt="Qazlal 2" title="Qazlal 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#0088cc" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ru.png" alt="Ru 1" title="Ru 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#604020" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png" alt="Sif Muna 1" title="Sif Muna 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000099" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png" alt="The Shining One 1" title="The Shining One 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffd633" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/trog.png" alt="Trog 1" title="Trog 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#990000" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png" alt="Uskayaw 1" title="Uskayaw 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#4d0026" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png" alt="Vehumet 2" title="Vehumet 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffb3ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png" alt="Wu Jian Council 1" title="Wu Jian Council 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff3333" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png" alt="Xom 3" title="Xom 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#00ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png" alt="Yredelemnul 3" title="Yredelemnul 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#994d00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/zin.png" alt="Zin 3" title="Zin 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#e6e6e6" loading="lazy"></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">31</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/rrcipolla.html">rrcipolla</a></td><td class="px-2 text-right text-monospace py-1">42</td><td class="px-2 py-1"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png" alt="Ashenzari 3" title="Ashenzari 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ffbb99" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png" alt="Cheibriados 1" title="Cheibriados 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#66ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png" alt="Dithmenos 2" title="Dithmenos 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#330033" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/elyvilon.png" alt="Elyvilon 1" title="Elyvilon 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff69b4" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png" alt="Fedhas 2" title="Fedhas 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#0b2b26" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png" alt="Gozag 2" title="Gozag 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#cc9900" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/hepliaklqana.png" alt="Hepliaklqana 1" title="Hepliaklqana 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#00b359" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png" alt="Ignis 2" title="Ignis 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#f5ec89" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png" alt="Jiyva 2" title="Jiyva 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#99ff66" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/kikubaaqudgha.png" alt="Kikubaaqudgha 1" title="Kikubaaqudgha 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000000" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/makhleb.png" alt="Makhleb 3" title="Makhleb 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff3300" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/nemelex-xobeh.png" alt="Nemelex Xobeh 1" title="Nemelex Xobeh 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff66ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png" alt="Okawaru 2" title="Okawaru 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#99b3e6" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png" alt="Qazlal 1" title="Qazlal 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#0088cc" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ru.png" alt="Ru 1" title="Ru 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#604020" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png" alt="Sif Muna 1" title="Sif Muna 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000099" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png" alt="The Shining One 1" title="The Shining One 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffd633" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/trog.png" alt="Trog 1" title="Trog 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#990000" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png" alt="Uskayaw 1" title="Uskayaw 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#4d0026" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png" alt="Vehumet 2" title="Vehumet 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffb3ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png" alt="Wu Jian Council 1" title="Wu Jian Council 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff3333" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png" alt="Xom 2" title="Xom 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ff0000" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png" alt="Yredelemnul 3" title="Yredelemnul 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#994d00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/zin.png" alt="Zin 2" title="Zin 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#e6e6e6" loading="lazy"></td></tr>
+<tr class=""><td class="px-2 text-right text-monospace py-1">34</td><td class="px-2 py-1"><a href="https://crawl.develz.org/tournament/0.35/players/removed.html">removed</a></td><td class="px-2 text-right text-monospace py-1">39</td><td class="px-2 py-1"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png" alt="Ashenzari 2" title="Ashenzari 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffbb99" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png" alt="Cheibriados 3" title="Cheibriados 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#66ffff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png" alt="Dithmenos 1" title="Dithmenos 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#330033" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/elyvilon.png" alt="Elyvilon 2" title="Elyvilon 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ff69b4" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png" alt="Fedhas 1" title="Fedhas 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#0b2b26" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png" alt="Gozag 2" title="Gozag 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#cc9900" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png" alt="Ignis 2" title="Ignis 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#f5ec89" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png" alt="Jiyva 3" title="Jiyva 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#99ff66" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/lugonu.png" alt="Lugonu 1" title="Lugonu 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#990073" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/makhleb.png" alt="Makhleb 3" title="Makhleb 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff3300" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/nemelex-xobeh.png" alt="Nemelex Xobeh 3" title="Nemelex Xobeh 3"
+                              class="pixel-art banner-tier-3"
+                              style="border-color:#ff66ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png" alt="Okawaru 1" title="Okawaru 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#99b3e6" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png" alt="Qazlal 1" title="Qazlal 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#0088cc" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/ru.png" alt="Ru 1" title="Ru 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#604020" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png" alt="Sif Muna 1" title="Sif Muna 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#000099" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png" alt="The Shining One 1" title="The Shining One 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffd633" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png" alt="Uskayaw 1" title="Uskayaw 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#4d0026" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png" alt="Vehumet 2" title="Vehumet 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#ffb3ff" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png" alt="Wu Jian Council 1" title="Wu Jian Council 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ff3333" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png" alt="Xom 1" title="Xom 1"
+                              class="pixel-art banner-tier-1"
+                              style="border-color:#ffff00" loading="lazy"><img src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png" alt="Yredelemnul 2" title="Yredelemnul 2"
+                              class="pixel-art banner-tier-2"
+                              style="border-color:#994d00" loading="lazy"></td></tr>
+</table>
+</div>
+
+    </div>
+  </div>
+
+
+      <div class="row">
+              <small>Last updated 2026-12-20 20:21:19 UTC.</small>
+            </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.26.0/moment.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/dataTables.bootstrap4.min.js"></script>
+    <script src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
+    <script src="https://crawl.develz.org/tournament/0.35/script.js"></script>
+  </body>
+</html>

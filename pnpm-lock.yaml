@@ -161,6 +161,9 @@ importers:
       dcss-player-parser:
         specifier: workspace:*
         version: link:../../packages/dcss-player-parser
+      dcss-tournament-parser:
+        specifier: workspace:*
+        version: link:../../packages/dcss-tournament-parser
       embla-carousel-react:
         specifier: 8.5.1
         version: 8.5.1(react@19.2.0)
@@ -322,6 +325,18 @@ importers:
         specifier: ^1.0.0
         version: 1.6.1(@types/node@20.19.27)(lightningcss@1.30.2)
 
+  packages/dcss-tournament-parser:
+    devDependencies:
+      '@types/node':
+        specifier: ^20.10.0
+        version: 20.19.27
+      typescript:
+        specifier: ^5.3.0
+        version: 5.9.3
+      vitest:
+        specifier: ^1.0.0
+        version: 1.6.1(@types/node@20.19.27)(lightningcss@1.30.2)
+
   packages/game-data-db:
     dependencies:
       pg:
@@ -371,6 +386,22 @@ importers:
       dcss-morgue-parser:
         specifier: workspace:*
         version: link:../../packages/dcss-morgue-parser
+    devDependencies:
+      '@types/node':
+        specifier: ^20.10.0
+        version: 20.19.27
+      tsx:
+        specifier: ^4.7.0
+        version: 4.21.0
+      typescript:
+        specifier: ^5.3.0
+        version: 5.9.3
+
+  scripts/tournament-snapshot:
+    dependencies:
+      dcss-tournament-parser:
+        specifier: workspace:*
+        version: link:../../packages/dcss-tournament-parser
     devDependencies:
       '@types/node':
         specifier: ^20.10.0

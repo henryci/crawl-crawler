@@ -13,6 +13,7 @@ import Image from "next/image"
 const navigation = [
   { name: "Streak Analytics", href: "/analytics", tooltipKey: "analytics" as const, secondary: false },
   { name: "Combo Records", href: "/records", tooltipKey: "records" as const, secondary: false },
+  { name: "Tournament", href: "/tournament", tooltipKey: "tournament" as const, secondary: false },
   { name: "Player Summary", href: "/player", tooltipKey: "playerSummary" as const, secondary: false },
   { name: "Morgue Summary", href: "/morgue", tooltipKey: "morgueViewer" as const, secondary: false },
   { name: "Blog", href: "/blog", tooltipKey: "blog" as const, secondary: false },
@@ -46,7 +47,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex md:items-center">
+          <div className="hidden lg:flex lg:items-center">
             <div className="flex gap-1 items-center">
               {navigation.filter((item) => !item.secondary).map((item) => (
                 <Tooltip key={item.name}>
@@ -54,7 +55,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       className={cn(
-                        "px-3 py-2 text-sm font-medium rounded-md transition-colors",
+                        "whitespace-nowrap px-2 py-2 text-sm font-medium rounded-md transition-colors xl:px-3",
                         pathname === item.href || pathname?.startsWith(item.href + "/")
                           ? "bg-secondary text-foreground"
                           : "text-muted-foreground hover:text-foreground hover:bg-secondary/50",
@@ -77,7 +78,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       className={cn(
-                        "px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors",
+                        "whitespace-nowrap px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors",
                         pathname === item.href || pathname?.startsWith(item.href + "/")
                           ? "bg-secondary text-foreground"
                           : "text-muted-foreground/70 hover:text-muted-foreground hover:bg-secondary/50",
@@ -94,13 +95,13 @@ export function Header() {
             </div>
           </div>
           {/* Mobile menu button */}
-          <Button variant="ghost" size="icon" className="md:hidden" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+          <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </Button>
         </nav>
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-border bg-background">
+          <div className="lg:hidden border-t border-border bg-background">
             <div className="space-y-1 px-4 py-3">
               {navigation.filter((item) => !item.secondary).map((item) => (
                 <Link

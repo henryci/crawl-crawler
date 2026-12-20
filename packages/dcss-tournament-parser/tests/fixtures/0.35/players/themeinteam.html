@@ -1,0 +1,1603 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+      
+  TheMeInTeam
+
+    </title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.3.1/css/fixedColumns.bootstrap4.min.css"/>
+    <link rel="stylesheet" href="https://crawl.develz.org/tournament/0.35/style.css">
+  </head>
+
+  <body class="text-light">
+    <a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+    <nav class="navbar navbar-dark navbar-expand-lg">
+      <a class="navbar-brand overflow-hidden" href="https://crawl.develz.org/tournament/0.35">
+        <img src="https://crawl.develz.org/tournament/0.35/images/stone_soup_icon-32x32.png" class="pixel-art mr-1 align-top" width="32" height="32" alt="">
+        Dungeon Crawl Stone Soup 0.35 Tournament
+      </a>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/overview.html>Home</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35>Rules</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link active" href=https://crawl.develz.org/tournament/0.35/all-players-ranks.html>Players</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/teams.html>Clans</a>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " data-toggle="dropdown" href="#" role="button">Player Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/win-rate.html">Win Rate</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/lowest-turncount-win.html">Lowest Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " data-toggle="dropdown" href="#" role="button">Clan Categories</a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-exploration.html">Exploration</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-piety.html">Piety</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-unique-harvesting.html">Unique Harvesting</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-nemelex-choice.html">Nemelex' Choice</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-combo-high-scores.html">Combo High Scores</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-streak-length.html">Streak Length</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-best-high-score.html">Best High Score</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-low-turncount-win.html">Low Turncount Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-fastest-real-time-win.html">Fastest Real Time Win</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-gem-collection.html">Gem Collection</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-ziggurat-diving.html">Ziggurat Diving</a></li>
+                  <li><a class="dropdown-item" href="https://crawl.develz.org/tournament/0.35/clan-banner-collection.html">Banner Collection</a></li>
+                </ul>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/current-games.html>Ongoing Games</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/combo-scoreboard.html>Combo Scoreboard</a>
+              </li>
+          
+              <li class="nav-item">
+                <a class="nav-link " href=https://crawl.develz.org/tournament/0.35/search.html>Search</a>
+              </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container my-3" id="content">
+      
+  <div class="row">
+    <div class="col">
+      <h1 class="display-4">
+        TheMeInTeam
+      </h1>
+      <p class="lead">
+        <b>
+          Overall rank:
+        </b>
+        <a href="https://crawl.develz.org/tournament/0.35/all-players-ranks.html">
+          2
+          <small>
+            of 1655
+          </small>
+        </a>
+        </small>
+      </p>
+      <p class="lead">
+        Clan: <a href="https://crawl.develz.org/tournament/0.35/clans/the-indomitable-cosplayers-draconius.html">The Indomitable Cosplayers</a>
+      </p>
+    </div>
+  </div>
+
+  
+
+  <div class="row">
+    <div class="col">
+      <ul class="nav nav-tabs mb-2" role="tablist">
+        <li class="nav-item" role="presentation">
+          <a class="nav-link active" id="games-tab" data-toggle="tab"
+          href="#games" role="tab" aria-controls="games"
+          aria-selected="true">Games</a>
+        </li>
+        <li class="nav-item" role="presentation">
+          <a class="nav-link" id="individual-categories-tab"
+          data-toggle="tab" href="#individual-categories" role="tab"
+          aria-controls="individual-categories" aria-selected="false">Individual Categories</a>
+        </li>
+        <li class="nav-item" role="presentation">
+          <a class="nav-link" id="banners-tab" data-toggle="tab" href="#banners" role="tab" aria-controls="banners" aria-selected="false">Banners</a>
+        </li>
+      </ul>
+      <div class="tab-content">
+        <div class="tab-pane show active" id="games" role="tabpanel"
+        aria-labelledby="games-tab">
+          
+
+  <div class="row">
+    <div class="col">
+      <h2>Recent Games</h2>
+      <div class="table-responsive">
+<table class="table-striped table-dark table table-sm table-hover w-auto">
+<caption class="sr-only">Recent games for TheMeInTeam</caption>
+<thead>
+<tr><th scope="col">Score</th><th scope="col">Char</th><th scope="col">God</th><th scope="col">Place</th><th scope="col">Death</th><th scope="col">XL</th><th scope="col">Turns</th><th scope="col">Date</th><th scope="col">Server</th></tr>
+</thead>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261220-061415.txt">12,917,368</a></td><td class="">HuAl</td><td class="">Gozag</td><td class=""></td><td class="">escaped with the Orb and 15 runes and 3 gems (2 intact)!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">134,525</td><td class="">2026-12-20 06:14:15</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261219-021020.txt">1,844,632</a></td><td class="">GnHu</td><td class="">Hepliaklqana</td><td class=""></td><td class="">escaped with the Orb and 3 runes and 1 gem (0 intact)!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">63,733</td><td class="">2026-12-19 02:10:20</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261218-014307.txt">1,740,484</a></td><td class="">MDBr</td><td class="">Yredelemnul</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">63,212</td><td class="">2026-12-18 01:43:07</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261217-223554.txt">2,354,047</a></td><td class="">VSEE</td><td class="">Ashenzari</td><td class=""></td><td class="">escaped with the Orb and 3 runes and 5 gems (0 intact)!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">57,026</td><td class="">2026-12-17 22:35:54</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261217-044436.txt">3,460,436</a></td><td class="">MiFi</td><td class="">Yredelemnul</td><td class=""></td><td class="">escaped with the Orb and 3 runes and 8 gems (4 intact)!</td><td class="text-right text-monospace">25</td><td class="text-right text-monospace">30,406</td><td class="">2026-12-17 04:44:36</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261216-024619.txt">1,520,271</a></td><td class="">OpNe</td><td class="">Dithmenos</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">83,782</td><td class="">2026-12-16 02:46:19</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261215-054430.txt">1,472,860</a></td><td class="">ReWr</td><td class="">Kikubaaqudgha</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">93,236</td><td class="">2026-12-15 05:44:30</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261214-011540.txt">1,547,383</a></td><td class="">DrGl</td><td class="">Elyvilon</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">88,522</td><td class="">2026-12-14 01:15:40</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261213-033057.txt">1,796,513</a></td><td class="">MfMy</td><td class="">Sif Muna</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">60,109</td><td class="">2026-12-13 03:30:57</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261212-015018.txt">1,656,640</a></td><td class="">GCCA</td><td class="">Ignis</td><td class=""></td><td class="">escaped with the Orb and 3 runes!</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">69,150</td><td class="">2026-12-12 01:50:18</td><td class="">cbr2</td></tr>
+</table>
+</div>
+
+    </div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <h2>Won Games</h2>
+      <div class="table-responsive">
+<table class="table-striped table-dark table table-sm table-hover w-auto">
+<caption class="sr-only">Recent wins for TheMeInTeam</caption>
+<thead>
+<tr><th scope="col">Score</th><th scope="col">Player</th><th scope="col">Char</th><th scope="col">God</th><th scope="col">XL</th><th scope="col">Turns</th><th scope="col">Date</th><th scope="col">Server</th></tr>
+</thead>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261220-061415.txt">12,917,368</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">HuAl</td><td class="">Gozag</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">134,525</td><td class="">2026-12-20 06:14:15</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261219-021020.txt">1,844,632</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">GnHu</td><td class="">Hepliaklqana</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">63,733</td><td class="">2026-12-19 02:10:20</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261218-014307.txt">1,740,484</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">MDBr</td><td class="">Yredelemnul</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">63,212</td><td class="">2026-12-18 01:43:07</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261217-223554.txt">2,354,047</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">VSEE</td><td class="">Ashenzari</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">57,026</td><td class="">2026-12-17 22:35:54</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261217-044436.txt">3,460,436</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">MiFi</td><td class="">Yredelemnul</td><td class="text-right text-monospace">25</td><td class="text-right text-monospace">30,406</td><td class="">2026-12-17 04:44:36</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261216-024619.txt">1,520,271</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">OpNe</td><td class="">Dithmenos</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">83,782</td><td class="">2026-12-16 02:46:19</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261215-054430.txt">1,472,860</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">ReWr</td><td class="">Kikubaaqudgha</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">93,236</td><td class="">2026-12-15 05:44:30</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261214-011540.txt">1,547,383</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">DrGl</td><td class="">Elyvilon</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">88,522</td><td class="">2026-12-14 01:15:40</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261213-033057.txt">1,796,513</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">MfMy</td><td class="">Sif Muna</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">60,109</td><td class="">2026-12-13 03:30:57</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261212-015018.txt">1,656,640</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">GCCA</td><td class="">Ignis</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">69,150</td><td class="">2026-12-12 01:50:18</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261210-232347.txt">1,648,863</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">OnHs</td><td class="">Wu Jian</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">75,979</td><td class="">2026-12-10 23:23:47</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261210-052911.txt">1,646,383</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">KoFw</td><td class="">Nemelex Xobeh</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">71,570</td><td class="">2026-12-10 05:29:11</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261209-200926.txt">1,744,640</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">TeAr</td><td class="">Ru</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">65,634</td><td class="">2026-12-09 20:09:26</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261208-225159.txt">1,571,472</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">FoSt</td><td class="">Uskayaw</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">79,344</td><td class="">2026-12-08 22:51:59</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261208-010449.txt">1,745,311</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">TrSu</td><td class="">Makhleb</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">62,758</td><td class="">2026-12-08 01:04:49</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261207-031138.txt">1,529,882</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">SpHW</td><td class="">Ashenzari</td><td class="text-right text-monospace">26</td><td class="text-right text-monospace">83,871</td><td class="">2026-12-07 03:11:38</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261206-071123.txt">1,815,453</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">PoCj</td><td class="">Hepliaklqana</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">62,099</td><td class="">2026-12-06 07:11:23</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261206-011426.txt">1,622,048</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">CoEn</td><td class="">Okawaru</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">72,598</td><td class="">2026-12-06 01:14:26</td><td class="">cbr2</td></tr>
+<tr class="table-secondary"><td class="text-right text-monospace"><a href="https://cbro.berotato.org/morgue/TheMeInTeam/morgue-TheMeInTeam-20261204-235927.txt">1,856,413</a></td><td class=""><a href="https://crawl.develz.org/tournament/0.35/players/themeinteam.html">TheMeInTeam</a></td><td class="">NaNe</td><td class="">Hepliaklqana</td><td class="text-right text-monospace">27</td><td class="text-right text-monospace">56,146</td><td class="">2026-12-04 23:59:27</td><td class="">cbr2</td></tr>
+</table>
+</div>
+
+    </div>
+  </div>
+
+
+        </div>
+        <div class="tab-pane" id="individual-categories" role="tabpanel" aria-labelledby="individual-categories-tab">
+          
+
+
+
+<h2>Individual Categories</h2>
+<table class="table table-borderless table-dark table-striped table-hover w-auto">
+  <thead>
+    <tr>
+      <th scope="col">Category</th>
+      <th scope="col">Outcome</th>
+      <th scope="col">Points</th>
+      <!--<th scope="col">Notes</th>-->
+    <tr>
+  </thead>
+  <tbody>
+    <tr class="table-secondary">
+      <th scope="row">
+        <a href="https://crawl.develz.org/tournament/0.35/all-players-ranks.html">
+          Total
+        </a>
+      </th>
+      <th scope="row" class="text-monospace text-right">2</th>
+      <th scope="row" class="text-monospace text-right">
+        106,175
+      </th>
+      <!--<th scope="row"></th>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/exploration.html">
+          Exploration
+        </a>
+      </td>
+      <td class="text-monospace text-right">101/102</td>
+      <td class="text-monospace
+      text-right">9,902</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/piety.html">
+          Piety
+        </a>
+      </td>
+      <td class="text-monospace text-right">30/50</td>
+      <td class="text-monospace
+      text-right">6,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/unique-harvesting.html">
+          Unique Harvesting
+        </a>
+      </td>
+      <td class="text-monospace text-right">92/96</td>
+      <td class="text-monospace
+      text-right">9,583</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/winning.html">
+          Winning
+        </a>
+      </td>
+      <td class="text-monospace text-right">2/2</td>
+      <td class="text-monospace
+      text-right">10,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/win-rate.html">
+          Win Rate
+        </a>
+      </td>
+      <td class="text-monospace text-right">90.48</td>
+      <td class="text-monospace
+      text-right">10,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/streak-length.html">
+          Streak Length
+        </a>
+      </td>
+      <td class="text-monospace text-right">18</td>
+      <td class="text-monospace
+      text-right">20,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/nemelex-choice.html">
+          Nemelex' Choice
+        </a>
+      </td>
+      <td class="text-monospace text-right">15</td>
+      <td class="text-monospace
+      text-right">6,522</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/combo-high-scores.html">
+          Combo High Scores
+        </a>
+      </td>
+      <td class="text-monospace text-right">10</td>
+      <td class="text-monospace
+      text-right">521</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/best-high-score.html">
+          Best High Score
+        </a>
+      </td>
+      <td class="text-monospace text-right">12,917,368</td>
+      <td class="text-monospace
+      text-right">2,081</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/lowest-turncount-win.html">
+          Lowest Turncount Win
+        </a>
+      </td>
+      <td class="text-monospace text-right">30,406</td>
+      <td class="text-monospace
+      text-right">4,263</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/fastest-real-time-win.html">
+          Fastest Real Time Win
+        </a>
+      </td>
+      <td class="text-monospace text-right">02:54:42</td>
+      <td class="text-monospace
+      text-right">1,806</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/ziggurat-diving.html">
+          Ziggurat Diving
+        </a>
+      </td>
+      <td class="text-monospace text-right">140/140</td>
+      <td class="text-monospace
+      text-right">10,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/gem-collection.html">
+          Gem Collection
+        </a>
+      </td>
+      <td class="text-monospace text-right">13/13</td>
+      <td class="text-monospace
+      text-right">10,000</td>
+      <!--<td></td>-->
+    </tr>
+  
+    <tr>
+      <td>
+        <a href="https://crawl.develz.org/tournament/0.35/banner-collection.html">
+          Banner Collection
+        </a>
+      </td>
+      <td class="text-monospace text-right">55/100</td>
+      <td class="text-monospace
+      text-right">5,500</td>
+      <!--<td></td>-->
+    </tr>
+  </tbody>
+</table>
+
+        </div>
+        <div class="tab-pane" id="banners" role="tabpanel" aria-labelledby="banners-tab">
+          
+
+<h2>Banners</h2>
+
+<p>
+  Banners give points in the individual & clan banner categories.
+  Banner tiers are worth 1, 2, and 4 points for tiers one, two, and
+  three respectively.
+</p>
+
+<table class="table table-borderless table-dark table-striped table-hover w-auto">
+  <thead>
+    <tr>
+      <th scope="col">Banner</th>
+      <th scope="col">Tier One</th>
+      <th scope="col">Tier Two</th>
+      <th scope="col">Tier Three</th>
+    <tr>
+  </thead>
+  <tbody>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/ashenzari.png"
+          alt="Ashenzari"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Explorer
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter a rune branch other than the Abyss.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Collect 5 distinct runes.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Collect all 17 runes.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/cheibriados.png"
+          alt="Cheibriados"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Slow &amp; Steady
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Reach experience level 9 in two consecutive games.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Achieve a two-win streak.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Achieve four-win streak with four distinct species and four distinct backgrounds.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/dithmenos.png"
+          alt="Dithmenos"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Politician
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Steal a combo high score that was previously of at least 1,000 points.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Steal a combo high score for a previously won combo.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Steal a species or background high score that was previously of at least 10,000,000 points.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/elyvilon.png"
+          alt="Elyvilon"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Pacifist
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Collect a first rune with fewer than 750 kills.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Win with fewer than 2000 kills.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win with fewer than 1000 kills.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/fedhas.png"
+          alt="Fedhas"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Nature's Ally
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter the Crypt.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Get the golden rune.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Enter Tomb for the first time after picking up the Orb of Zot, and then get the golden rune.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/gozag.png"
+          alt="Gozag"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Avarice
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Find 1000 gold in a single game.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Find the silver rune.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Find the iron rune before entering Pandemonium or any branch of the dungeon containing any other rune. This means that only Temple, Lair, Orc, Elf, Depths, Abyss, Hell, and Dis can be entered.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/hepliaklqana.png"
+          alt="Hepliaklqana"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Inheritor
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter the Lair of Beasts while worshipping a god from a faded altar, having worshipped no other gods.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Collect a rune while worshipping a god from a faded altar, having worshipped no other gods.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Win a game while worshipping a god from a faded altar, having worshipped no other gods.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/ignis.png"
+          alt="Ignis"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Pious
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Champion a god.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Champion 5 gods.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Champion 13 gods.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/jiyva.png"
+          alt="Jiyva"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Gelatinous Body
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Reach experience level 9 with at least 5 distinct species and at least 5 distinct backgrounds.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Get a rune with at least 5 distinct species and at least 5 distinct backgrounds.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Win with at least 5 distinct species and at least 5 distinct backgrounds.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/kikubaaqudgha.png"
+          alt="Kikubaaqudgha"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Lord of Darkness
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 1:
+          </b>
+          Reach the last level of the Orcish Mines without having entered the Lair.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Reach the last level of the Depths without having entered the Lair.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win a game without having entered the Lair, the Orcish Mines, or the Vaults.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/lugonu.png"
+          alt="Lugonu"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Spiteful
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Become the champion of Ru (the first step towards betraying Ru).
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          After becoming the champion of Ru, abandon Ru and become the champion of a different god.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win a game in which you become the champion of Ru and then abandon Ru before entering any branches other than the Temple and the Lair.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/makhleb.png"
+          alt="Makhleb"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Speed Demon
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 1:
+          </b>
+          Reach the end of Lair in 27 minutes as a non-Formicid.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Find a rune in 54 minutes.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win the game in 2 hours and 27 minutes.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/nemelex-xobeh.png"
+          alt="Nemelex Xobeh"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Nemelex' Choice
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Reach experience level 9 with a Nemelex' choice combo.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Get a rune with a Nemelex' choice combo.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Win a given Nemelex' choice combo. (Awarded even if you're not in the first 9.)
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/okawaru.png"
+          alt="Okawaru"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Conqueror
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Achieve a personal high score of 1,000,000.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Achieve a personal high score of 9,000,000.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Achieve a personal high score of 27,000,000.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/qazlal.png"
+          alt="Qazlal"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Prophet
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter the Lair of Beasts with Invocations as your highest skill.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Win the game with Invocations as your highest skill.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Over the course of the tournament, win with three different different gods and Invocations as your highest skill.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/ru.png"
+          alt="Ru"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Ascetic
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 1:
+          </b>
+          Reach the Ecumenical Temple without using any potions or scrolls.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Reach the last level of the Lair of Beasts without using any potions or scrolls.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Collect a rune without using any potions or scrolls. This rune cannot be the slimy or abyssal rune: Ru requires you to undergo this sacrifice for longer.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/sif-muna.png"
+          alt="Sif Muna"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Lorekeeper
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Reach the last level of the Lair as a non-formicid without raising any skill to 13.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Win without raising any skill to 20.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win without raising any skill to 13.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/the-shining-one.png"
+          alt="The Shining One"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Vow of Courage
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          In a single game, kill Sigmund before entering the Depths.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          In a single game, get four runes before entering the Depths.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          In a single game, get six runes before entering the Depths.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/trog.png"
+          alt="Trog"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Rage
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 1:
+          </b>
+          Enter the Vaults with no runes.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Pick up the silver rune as your first rune before any entering any rune branch other than Vaults and the Abyss.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Pick up the golden rune as your first rune before any entering any rune branch other than Vaults, Tomb, or Abyss, and before entering Vaults:5.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/uskayaw.png"
+          alt="Uskayaw"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Graceful
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Collect a gem.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Win with 3 gems intact.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win with all 11 gems intact.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/vehumet.png"
+          alt="Vehumet"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Ruthless Efficiency
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Reach the last level of the Lair as a non-formicid before reaching experience level 13.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Find a rune before reaching experience level 17.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Win the game before reaching experience level 22.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/wu-jian-council.png"
+          alt="Wu Jian Council"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Sifu
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter the Temple in under 3,000 turns.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 2:
+          </b>
+          Enter the third floor of the Elven Halls in under 12,000 turns.
+          
+        </p>
+      </td>
+      
+      <td>
+        <p class="small">
+          
+          <b>
+            Tier 3:
+          </b>
+          Enter the final floor of Gehenna in under 27,000 turns.
+          
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/xom.png"
+          alt="Xom"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Descent Into Madness
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter a Ziggurat.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Reach the 10th floor of a Ziggurat.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Exit a Ziggurat from its lowest floor.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/yredelemnul.png"
+          alt="Yredelemnul"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Harvest
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Kill 27 distinct uniques over the course of the tournament.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Kill 54 distinct uniques over the course of the tournament.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Kill 81 distinct uniques over the course of the tournament.
+          </s>
+        </p>
+      </td>
+  
+    <tr>
+      <td>
+        <img
+          src="https://crawl.develz.org/tournament/0.35/images/altar/zin.png"
+          alt="Zin"
+          class="pixel-art"
+          loading="lazy"
+        >
+        Angel of Justice
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 1 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 1:
+          </b>
+          Enter either Pandemonium or any branch of Hell.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 2 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 2:
+          </b>
+          Kill at least one unique pan lord and at least one unique hell lord over the course of the tournament.
+          </s>
+        </p>
+      </td>
+      
+      <td>
+        <img src="https://crawl.develz.org/tournament/0.35/images/gui/prompt_yes.png" class="float-left mr-1" alt="Tier 3 achieved">
+        <p class="small">
+          <s>
+          <b>
+            Tier 3:
+          </b>
+          Kill all four unique pan lords, all four unique hell lords, and the Serpent of Hell (at least once) over the course of the tournament.
+          </s>
+        </p>
+      </td>
+  </tbody>
+</table>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+      <div class="row">
+              <small>Last updated 2026-12-20 20:21:14 UTC.</small>
+            </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.26.0/moment.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.21/js/dataTables.bootstrap4.min.js"></script>
+    <script src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
+    <script src="https://crawl.develz.org/tournament/0.35/script.js"></script>
+  </body>
+</html>
